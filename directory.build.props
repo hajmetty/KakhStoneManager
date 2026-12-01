@@ -13,4 +13,9 @@
     <Authors>Kakh Development Team</Authors>
     <Description>Modular Windows desktop application for managing a stone product store (Kakh Stone Store).</Description>
   </PropertyGroup>
+  <ItemGroup>
+    <Using Include="System.Security.Cryptography" />
+    <Using Include="System.Text" />
+    <Using Include="System.Text.Json" />
+  </ItemGroup>
 </Project>
