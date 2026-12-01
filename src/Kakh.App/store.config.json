@@ -1,0 +1,113 @@
+{
+  "version": "1.0.0",
+  "store": {
+    "name": "",
+    "managerPhone": "",
+    "address": "",
+    "landlinePhone": "",
+    "cards": [],
+    "bankAccounts": [],
+    "ibans": [],
+    "defaultVatPercent": 9.0,
+    "logoPath": "assets/kakh-logo.jpg",
+    "instagram": "@Sang_masnoie_kakh"
+  },
+  "branding": {
+    "theme": "BlackGold",
+    "primaryColor": "#D4AF37",
+    "backgroundColor": "#0A0A0A",
+    "secondaryBackgroundColor": "#1A1A1A",
+    "textColor": "#F5E6C8",
+    "accentColor": "#B8860B",
+    "fontFamily": "Vazirmatn",
+    "defaultFontWeight": 400,
+    "headingFontWeight": 700,
+    "amountFontWeight": 600
+  },
+  "splash": {
+    "videoPath": "assets/splash-video.mp4",
+    "locationImagePath": "assets/store-location.jpg",
+    "logoImagePath": "assets/kakh-logo.jpg",
+    "totalDurationSeconds": 10,
+    "stampAtSecond": 4,
+    "logoPiecesCount": 12,
+    "overlayExistingLogo": true
+  },
+  "license": {
+    "trialDays": 7,
+    "activationCodeHash": "",
+    "recoveryKeyFile": "recovery.key"
+  },
+  "auth": {
+    "defaultAdminPassword": "admin123",
+    "defaultUserPassword": "user123",
+    "forcePasswordChangeOnFirstLogin": true,
+    "minPasswordLength": 8,
+    "requireDigit": true,
+    "requireLetter": true,
+    "rateLimitMaxAttempts": 5,
+    "rateLockoutMinutes": 5
+  },
+  "invoice": {
+    "defaultPaperSize": "A4",
+    "numberFormat": "{seq:000}-{day:00}-{month:00}-{year:0000}",
+    "seqStartPerYear": 1,
+    "watermarkLogo": true,
+    "showAddress": true,
+    "showRandomQuote": true,
+    "vatEnabled": true
+  },
+  "currency": {
+    "code": "IRR",
+    "name": "ریال",
+    "decimalPlaces": 0,
+    "groupSeparator": ",",
+    "usePersianDigits": true
+  },
+  "calendar": {
+    "type": "Jalali",
+    "timezone": "Asia/Tehran"
+  },
+  "backup": {
+    "autoBackupEnabled": true,
+    "defaultTime": "02:00",
+    "fileNameFormat": "backup_{year:0000}-{month:00}-{day:00}_{hour:00}-{minute:00}.json",
+    "warnMinutesBefore": 10,
+    "warnDurationSeconds": 15,
+    "encryptionEnabled": true
+  },
+  "sms": {
+    "defaultProvider": "melipayamak",
+    "providers": ["melipayamak", "kavehnegar"]
+  },
+  "messengers": [
+    {
+      "key": "rubika",
+      "name": "روبیکا",
+      "logoPath": "Assets/Logos/rubika-logo.png",
+      "webUrl": "https://app.rubika.ir/"
+    },
+    {
+      "key": "eita",
+      "name": "ایتا",
+      "logoPath": "Assets/Logos/eita-logo.png",
+      "webUrl": "https://www.eitaa.com/"
+    },
+    {
+      "key": "baleh",
+      "name": "بله",
+      "logoPath": "Assets/Logos/baleh-logo.png",
+      "webUrl": "https://bale.ai/"
+    }
+  ],
+  "database": {
+    "engine": "sqlite",
+    "encryption": "sqlcipher",
+    "path": "%APPDATA%/KakhStoneManager/data.kakh.db"
+  },
+  "security": {
+    "auditLogEncrypted": true,
+    "autoSecurityScanIntervalHours": 24,
+    "preventDefaultPasswordUsage": true
+  }
+}

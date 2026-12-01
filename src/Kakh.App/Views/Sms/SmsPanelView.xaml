@@ -1,0 +1,238 @@
+<UserControl x:Class="Kakh.App.Views.Sms.SmsPanelView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             FlowDirection="RightToLeft"
+             Background="#0A0A0A"
+             FontFamily="Vazirmatn">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="20" MaxWidth="900">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- عنوان -->
+            <TextBlock Grid.Row="0"
+                       Text="پنل پیامکی"
+                       Foreground="#D4AF37"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       Margin="0,0,0,16"/>
+
+            <!-- ===== تنظیمات سرویس ===== -->
+            <Border Grid.Row="1"
+                    Background="#1A1A1A"
+                    BorderBrush="#8B7355"
+                    BorderThickness="1"
+                    CornerRadius="6"
+                    Padding="16"
+                    Margin="0,0,0,16">
+                <StackPanel>
+                    <TextBlock Text="تنظیمات سرویس پیامک"
+                               Foreground="#D4AF37"
+                               FontSize="16"
+                               FontWeight="Bold"
+                               Margin="0,0,0,16"/>
+
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="180"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="سرویس پیامک" Foreground="#D4AF37" FontSize="13" VerticalAlignment="Center"/>
+                        <ComboBox Grid.Column="1" x:Name="ProviderCombo"
+                                  FontSize="14" Padding="10,8"
+                                  Background="#0A0A0A" Foreground="#F5E6C8" BorderBrush="#8B7355"
+                                  BorderThickness="1" SelectedIndex="0">
+                            <ComboBoxItem Content="ملی پیامک"/>
+                            <ComboBoxItem Content="کاوه‌نگار"/>
+                        </ComboBox>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="180"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="شماره فرستنده" Foreground="#D4AF37" FontSize="13" VerticalAlignment="Center"/>
+                        <TextBox Grid.Column="1" x:Name="SenderNumberBox"
+                                 FontSize="14" Padding="10,8"
+                                 Background="#0A0A0A" Foreground="#F5E6C8" BorderBrush="#8B7355"
+                                 BorderThickness="1"
+                                 Tag="مثلاً 3000123456"/>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="180"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="کلید API / توکن" Foreground="#D4AF37" FontSize="13" VerticalAlignment="Center"/>
+                        <TextBox Grid.Column="1" x:Name="ApiTokenBox"
+                                 FontSize="14" Padding="10,8"
+                                 Background="#0A0A0A" Foreground="#F5E6C8" BorderBrush="#8B7355"
+                                 BorderThickness="1"/>
+                    </Grid>
+
+                    <!-- فیلدهای مخصوص ملی پیامک -->
+                    <Grid Margin="0,0,0,12" x:Name="MelipayamakFields">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="180"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="نام کاربری (ملی پیامک)" Foreground="#999" FontSize="13" VerticalAlignment="Center"/>
+                        <TextBox Grid.Column="1" x:Name="UsernameBox"
+                                 FontSize="14" Padding="10,8"
+                                 Background="#0A0A0A" Foreground="#F5E6C8" BorderBrush="#8B7355"
+                                 BorderThickness="1"/>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,16" x:Name="MelipayamakPasswordFields">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="180"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="رمز (ملی پیامک)" Foreground="#999" FontSize="13" VerticalAlignment="Center"/>
+                        <PasswordBox Grid.Column="1" x:Name="PasswordBox"
+                                     FontSize="14" Padding="10,8"
+                                     Background="#0A0A0A" Foreground="#F5E6C8" BorderBrush="#8B7355"
+                                     BorderThickness="1"/>
+                    </Grid>
+
+                    <!-- دکمه‌های ذخیره و تست -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                        <Button x:Name="SaveSettingsButton"
+                                Content="ذخیره تنظیمات"
+                                Background="#D4AF37"
+                                Foreground="#0A0A0A"
+                                FontWeight="Bold"
+                                Padding="20,10"
+                                BorderThickness="0"
+                                Margin="0,0,12,0"
+                                Cursor="Hand"
+                                Click="SaveSettingsButton_Click"/>
+                        <Button x:Name="TestConnectionButton"
+                                Content="تست اتصال"
+                                Background="Transparent"
+                                Foreground="#D4AF37"
+                                BorderBrush="#8B7355"
+                                BorderThickness="1"
+                                Padding="20,10"
+                                Cursor="Hand"
+                                Click="TestConnectionButton_Click"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- ===== ارسال پیامک ===== -->
+            <Border Grid.Row="2"
+                    Background="#1A1A1A"
+                    BorderBrush="#8B7355"
+                    BorderThickness="1"
+                    CornerRadius="6"
+                    Padding="16"
+                    Margin="0,0,0,16">
+                <StackPanel>
+                    <TextBlock Text="ارسال پیامک"
+                               Foreground="#D4AF37"
+                               FontSize="16"
+                               FontWeight="Bold"
+                               Margin="0,0,0,16"/>
+
+                    <!-- متن پیام -->
+                    <TextBlock Text="متن پیام" Foreground="#D4AF37" FontSize="13" Margin="0,0,0,6"/>
+                    <TextBox Grid.Row="3" x:Name="MessageBox"
+                             FontSize="14" Padding="10,8"
+                             Background="#0A0A0A" Foreground="#F5E6C8" BorderBrush="#8B7355"
+                             BorderThickness="1" Margin="0,0,0,12"
+                             AcceptsReturn="True" Height="80"
+                             TextWrapping="Wrap"
+                             Tag="متن پیامک خود را اینجا وارد کنید..."/>
+
+                    <!-- لیست گیرندگان -->
+                    <TextBlock Text="گیرندگان (از لیست مشتریان انتخاب کنید)" Foreground="#D4AF37" FontSize="13" Margin="0,0,0,6"/>
+                    <Border Background="#0A0A0A"
+                            BorderBrush="#8B7355"
+                            BorderThickness="1"
+                            CornerRadius="4"
+                            Height="180"
+                            Margin="0,0,0,12">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel x:Name="RecipientsList" Margin="8"/>
+                        </ScrollViewer>
+                    </Border>
+
+                    <!-- دکمه‌های انتخاب -->
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,16">
+                        <Button Content="انتخاب همه"
+                                Background="Transparent"
+                                Foreground="#D4AF37"
+                                BorderBrush="#8B7355"
+                                BorderThickness="1"
+                                Padding="12,6"
+                                Margin="0,0,8,0"
+                                Cursor="Hand"
+                                Click="SelectAllButton_Click"/>
+                        <Button Content="لغو انتخاب همه"
+                                Background="Transparent"
+                                Foreground="#F5E6C8"
+                                BorderBrush="#8B7355"
+                                BorderThickness="1"
+                                Padding="12,6"
+                                Margin="0,0,8,0"
+                                Cursor="Hand"
+                                Click="DeselectAllButton_Click"/>
+                        <TextBlock x:Name="SelectedCountText"
+                                   Text="۰ انتخاب شده"
+                                   Foreground="#D4AF37"
+                                   FontSize="13"
+                                   VerticalAlignment="Center"
+                                   Margin="12,0,0,0"/>
+                    </StackPanel>
+
+                    <!-- دکمه ارسال -->
+                    <Button x:Name="SendButton"
+                            Content="📨 ارسال پیامک به انتخاب‌شده‌ها"
+                            Background="#4CAF50"
+                            Foreground="White"
+                            FontWeight="Bold"
+                            FontSize="14"
+                            Padding="20,12"
+                            BorderThickness="0"
+                            Cursor="Hand"
+                            HorizontalAlignment="Center"
+                            Click="SendButton_Click"/>
+                </StackPanel>
+            </Border>
+
+            <!-- پیام وضعیت -->
+            <Border Grid.Row="14"
+                    x:Name="StatusBorder"
+                    Background="#1A1A1A"
+                    BorderBrush="#8B7355"
+                    BorderThickness="1"
+                    CornerRadius="6"
+                    Padding="12,8"
+                    Margin="0,16,0,0">
+                <TextBlock x:Name="StatusText"
+                           Text="آماده"
+                           Foreground="#999"
+                           FontSize="12"/>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

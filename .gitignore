@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+publish/
+data.kakh.db
+recovery.key
+*.log
+*.log.enc
+last-session.json
+

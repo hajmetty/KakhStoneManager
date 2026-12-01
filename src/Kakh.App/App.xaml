@@ -1,0 +1,14 @@
+<Application x:Class="Kakh.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="Views/MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/Kakh.UI;component/Themes/BlackGold.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/Kakh.UI;component/Styles/Buttons.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/Kakh.UI;component/Styles/TextBoxes.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
