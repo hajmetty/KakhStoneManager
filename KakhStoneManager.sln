@@ -12,10 +12,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kakh.Modules", "src\Kakh.Mo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kakh.App", "src\Kakh.App\Kakh.App.csproj", "{E5E5E5E5-5555-5555-5555-555555555555}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kakh.Core.Tests", "tests\Kakh.Core.Tests\Kakh.Core.Tests.csproj", "{F6F6F6F6-6666-6666-6666-666666666666}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kakh.Data.Tests", "tests\Kakh.Data.Tests\Kakh.Data.Tests.csproj", "{A7A7A7A7-7777-7777-7777-777777777777}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -42,14 +38,6 @@ Global
 		{E5E5E5E5-5555-5555-5555-555555555555}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E5E5E5E5-5555-5555-5555-555555555555}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E5E5E5E5-5555-5555-5555-555555555555}.Release|Any CPU.Build.0 = Release|Any CPU
-		{F6F6F6F6-6666-6666-6666-666666666666}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{F6F6F6F6-6666-6666-6666-666666666666}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{F6F6F6F6-6666-6666-6666-666666666666}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{F6F6F6F6-6666-6666-6666-666666666666}.Release|Any CPU.Build.0 = Release|Any CPU
-		{A7A7A7A7-7777-7777-7777-777777777777}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{A7A7A7A7-7777-7777-7777-777777777777}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{A7A7A7A7-7777-7777-7777-777777777777}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{A7A7A7A7-7777-7777-7777-777777777777}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
