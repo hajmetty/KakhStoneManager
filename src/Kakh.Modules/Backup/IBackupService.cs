@@ -641,9 +641,9 @@ public class BackupService : IBackupService
     private static string FormatFileSize(double sizeKB)
     {
         if (sizeKB < 1024)
-            return $"{Kakh.Core.Localization.PersianDate.ToPersianDigits(sizeKB:0.##")} KB";
+            return $"{Kakh.Core.Localization.PersianDate.ToPersianDigits(sizeKB.ToString("0.##", System.Globalization.CultureInfo.InvariantCulture))} KB";
         var mb = sizeKB / 1024.0;
-        return $"{Kakh.Core.Localization.PersianDate.ToPersianDigits(mb:0.##)} MB";
+        return $"{Kakh.Core.Localization.PersianDate.ToPersianDigits(mb.ToString("0.##", System.Globalization.CultureInfo.InvariantCulture))} MB";
     }
 }
 
